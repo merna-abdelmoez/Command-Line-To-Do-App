@@ -1,0 +1,26 @@
+[
+  {
+    "id": "0932adb1-5352-4f13-99a8-7d173588080c",
+    "title": "Buy Eggs",
+    "priority": "high",
+    "tags": [
+      "shopping",
+      "food"
+    ],
+    "done": false,
+    "created_at": "2025-08-13 11:54:24.820679",
+    "due": null
+  },
+  {
+    "id": "93680448-2cc1-4bf3-9320-df17084b315f",
+    "title": "Buy groceries",
+    "priority": "high",
+    "tags": [
+      "shopping",
+      "food"
+    ],
+    "done": false,
+    "created_at": "2025-08-13 11:57:10.771336",
+    "due": null
+  }
+]
